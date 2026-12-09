@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dental Services | Eagle Dental | Homer, AK</title>
+<meta name="description" content="Cleanings & exams, deep cleanings, laser dentistry, sedation, tooth-colored fillings, crowns, emergency treatment, orthodontics and cosmetic dentistry in Homer, AK.">
+<meta name="theme-color" content="#1554d1">
+<link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+<link rel="apple-touch-icon" href="assets/logo-mark.png">
+<script>
+(function(){
+  /* Keep every picture visible: alternate stock photo, then a soft branded tile. */
+  var POOL = ["https://images.pexels.com/photos/3845810/pexels-photo-3845810.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/3845806/pexels-photo-3845806.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/3845553/pexels-photo-3845553.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/3952125/pexels-photo-3952125.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/3952127/pexels-photo-3952127.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/3952136/pexels-photo-3952136.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/4269934/pexels-photo-4269934.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/3779711/pexels-photo-3779711.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/3845767/pexels-photo-3845767.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/5622251/pexels-photo-5622251.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/4269943/pexels-photo-4269943.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/4269696/pexels-photo-4269696.jpeg?auto=compress&cs=tinysrgb&w=1600", "https://images.pexels.com/photos/4270361/pexels-photo-4270361.jpeg?auto=compress&cs=tinysrgb&w=1600"], used = {};
+  function tile(label){var t='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef4ff"/><stop offset="1" stop-color="#c9dafc"/></linearGradient></defs><rect width="400" height="480" fill="url(#g)"/><text x="200" y="275" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="108" fill="#0b2e6f">'+(label||'')+'</text></svg>';return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(t);}
+  document.addEventListener('error', function(e){
+    var el = e.target; if (!el) return;
+    if (el.tagName === 'SOURCE') { var v = el.parentElement; if (v && v.tagName === 'VIDEO' && el === v.querySelector('source:last-of-type')) v.style.display = 'none'; return; }
+    if (el.tagName !== 'IMG') return;
+    var tries = +(el.getAttribute('data-fb-try') || 0); el.setAttribute('data-fb-try', tries + 1);
+    if (tries > 4) { el.src = tile(); return; }
+    var h = 0, src = el.getAttribute('src') || ''; for (var i = 0; i < src.length; i++) h = (h * 31 + src.charCodeAt(i)) >>> 0;
+    for (var k = 0; k < POOL.length; k++) { var c = POOL[(h + k + tries) % POOL.length]; if (!used[c] || k === POOL.length - 1) { used[c] = 1; if (c !== src) { el.src = c; return; } } }
+    el.src = tile();
+  }, true);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-head: "Inter Tight", "Inter", ui-sans-serif, system-ui, sans-serif;
+  /* Kachemak Bay palette: deep ink, eagle blue, sky mist, sunset coral & gold */
+  --color-ink: #0d1b2a; --color-ink-2: #1c2b3c; --color-eagle: #1554d1; --color-eagle-2: #0b2e6f; --color-sky: #eef4ff; --color-mist: #f5f7fb;
+  --color-sunset: #ff8a5b; --color-gold: #ffc06b; --color-line: #e3e8f0;
+  --ease-soft: cubic-bezier(.22, .61, .36, 1); --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --animate-marquee: marquee 32s linear infinite; --animate-float: float 6s ease-in-out infinite; --animate-float-2: float 7.5s ease-in-out -2s infinite;
+  --animate-spin-slow: spin 22s linear infinite; --animate-ping-soft: pingsoft 2.4s ease-out infinite;
+  @keyframes marquee { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+  @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-12px) } }
+  @keyframes pingsoft { 0% { box-shadow: 0 0 0 0 rgb(255 255 255 / .55) } 100% { box-shadow: 0 0 0 16px rgb(255 255 255 / 0) } }
+}
+@layer base {
+  html { overflow-x: clip; scroll-behavior: smooth; }
+  body { @apply bg-white font-sans text-ink antialiased; overflow-x: clip; }
+  h1, h2, h3 { font-family: var(--font-head); font-weight: 600; letter-spacing: -0.035em; line-height: 1.02; }
+  ::selection { @apply bg-eagle text-white; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-eagle rounded-md; }
+  [hidden] { display: none !important; }
+}
+@layer components {
+  .tag { @apply inline-flex items-center gap-2 rounded-full bg-sky px-3.5 py-1.5 text-xs font-semibold text-eagle; }
+  .tag-dark { @apply inline-flex items-center gap-2 rounded-full bg-white/12 px-3.5 py-1.5 text-xs font-semibold text-white backdrop-blur-md ring-1 ring-white/20; }
+  .js [data-reveal] { opacity: 0; transform: translateY(36px); transition: opacity 1s var(--ease-out), transform 1s var(--ease-out); }
+  .js [data-reveal="scale"] { transform: scale(.94); } .js [data-reveal="clip"] { opacity: 1; transform: none; clip-path: inset(18% 18% 18% 18% round 2rem); transition: clip-path 1.3s var(--ease-out); }
+  .js [data-reveal].in { opacity: 1; transform: none; } .js [data-reveal="clip"].in { clip-path: inset(0 0 0 0 round 2rem); }
+  [data-reveal][data-d="1"] { transition-delay: .08s; } [data-reveal][data-d="2"] { transition-delay: .16s; } [data-reveal][data-d="3"] { transition-delay: .24s; }
+  .js [data-words] .w { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: .06em; }
+  .js [data-words] .w > span { display: inline-block; transform: translateY(105%); transition: transform 1s var(--ease-out); }
+  .js [data-words].in .w > span { transform: none; }
+  #hdr { transition: background-color .4s, box-shadow .4s, transform .4s; }
+  #hdr.is-solid { @apply bg-white/85 shadow-[0_10px_40px_-20px_rgb(13_27_42/.35)] backdrop-blur-xl; }
+  #hdr .logo-dark { display: none; } #hdr.is-solid .logo-light { display: none; } #hdr.is-solid .logo-dark { display: block; }
+  .nav-a { @apply relative rounded-full px-4 py-2 text-sm font-medium text-ink/70 transition hover:text-ink; }
+  .nav-a.is-active { @apply bg-sky text-eagle; }
+  #menu { opacity: 0; visibility: hidden; transform: translateY(-8px) scale(.98); transform-origin: top; transition: opacity .3s, transform .3s var(--ease-out), visibility .3s; } #menu.is-open { opacity: 1; visibility: visible; transform: none; }
+  [data-magnet] { transition: transform .25s var(--ease-soft), background-color .3s, color .3s; }
+  .tile { @apply relative flex items-center gap-3 overflow-hidden rounded-2xl border border-line bg-white p-4 font-medium transition duration-500; }
+  .tile::before { content: ""; @apply absolute inset-0 origin-left scale-x-0 bg-eagle transition-transform duration-500; z-index: 0; } .tile > * { position: relative; z-index: 1; }
+  .tile:hover::before { @apply scale-x-100; } .tile:hover { @apply border-eagle text-white; } .tile:hover .tile-ic { @apply bg-white/15 text-white; }
+  .icard img { transition: transform 1.2s var(--ease-out); } .icard:hover img { transform: scale(1.07); }
+  .icard .arr { transition: transform .4s var(--ease-out), background-color .3s; } .icard:hover .arr { transform: rotate(-45deg); @apply bg-white text-ink; }
+  .scard { @apply flex flex-col rounded-[1.75rem] border border-line bg-white p-7 transition duration-500 hover:-translate-y-1.5 hover:border-transparent hover:shadow-[0_30px_70px_-35px_rgb(21_84_209/.45)]; }
+  .scard:hover .scard-ic { @apply bg-eagle text-white; transform: rotate(-8deg) scale(1.05); } .scard-ic { transition: all .4s var(--ease-out); }
+  details[open] .faq-ic { transform: rotate(45deg); @apply bg-eagle text-white; }
+  [data-day-row].is-today { @apply bg-sky font-semibold text-eagle; }
+  [data-open] .dot { @apply bg-sunset; } [data-open].is-open .dot { @apply bg-emerald-400; box-shadow: 0 0 0 4px rgb(52 211 153 / .3); }
+  .cday { @apply grid aspect-square place-items-center rounded-xl text-sm font-medium text-ink transition enabled:hover:bg-sky disabled:cursor-not-allowed disabled:text-ink/20; }
+  .cday.is-today { @apply ring-1 ring-eagle/40; }
+  .cday[aria-pressed="true"] { @apply bg-eagle font-semibold text-white shadow-[0_10px_25px_-8px_rgb(21_84_209/.8)]; }
+  .tslot { @apply rounded-xl border border-line bg-white px-2 py-2.5 text-sm font-semibold text-ink transition hover:border-eagle hover:text-eagle; }
+  .tslot[aria-pressed="true"] { @apply border-ink bg-ink text-white; }
+  .fld { @apply mt-1.5 block w-full rounded-xl border border-line bg-mist px-4 py-3.5 text-ink placeholder:text-ink/35 transition focus:border-eagle focus:bg-white focus:outline-none focus:ring-4 focus:ring-eagle/15; }
+  .fl { @apply text-sm font-medium text-ink/75; }
+}
+@utility btn { @apply inline-flex items-center justify-center gap-2.5 rounded-full px-6 py-3.5 text-sm font-semibold transition duration-300; }
+@utility btn-blue { @apply btn bg-eagle text-white shadow-[0_14px_34px_-12px_rgb(21_84_209/.8)] hover:bg-eagle-2; }
+@utility btn-ink { @apply btn bg-ink text-white hover:bg-eagle; }
+@utility btn-white { @apply btn bg-white text-ink hover:bg-sky; }
+@utility btn-line { @apply btn border border-line bg-white text-ink hover:border-ink; }
+@utility btn-glass { @apply btn border border-white/30 bg-white/10 text-white backdrop-blur-md hover:bg-white hover:text-ink; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+<script src="assets/ed.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "name": "Eagle Dental", "telephone": "+1-907-235-8574", "url": "https://www.eagledentalhomer.com", "foundingDate": "2001", "address": {"@type": "PostalAddress", "streetAddress": "3732 Ben Walters Ln", "addressLocality": "Homer", "addressRegion": "AK", "postalCode": "99603", "addressCountry": "US"}, "employee": [{"@type": "Person", "name": "James Bourne", "honorificSuffix": "DDS"}, {"@type": "Person", "name": "Edward Todd", "honorificSuffix": "DDS"}], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "17:00"}]}</script>
+</head>
+<body>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[99] focus:rounded-full focus:bg-white focus:px-4 focus:py-2">Skip to content</a>
+<div class="fixed inset-x-0 top-0 z-[70] h-0.5"><div id="progress" class="h-full origin-left scale-x-0 bg-gradient-to-r from-eagle via-sunset to-gold"></div></div>
+<header id="hdr" class="fixed inset-x-0 top-0 z-50">
+  <div class="mx-auto flex max-w-[1320px] items-center justify-between gap-6 px-5 py-4 sm:px-10 sm:py-6">
+    <a href="index.html" aria-label="Eagle Dental home" class="shrink-0"><img src="assets/logo-light.svg" alt="Eagle Dental" width="240" height="56" class="logo-light h-10 w-auto sm:h-11"><img src="assets/logo.svg" alt="" width="240" height="56" class="logo-dark h-10 w-auto sm:h-11"></a>
+    <nav class="hidden items-center gap-1 rounded-full bg-white/90 p-1.5 shadow-[0_10px_30px_-18px_rgb(13_27_42/.35)] ring-1 ring-line backdrop-blur lg:flex" aria-label="Main"><a href="index.html" class="nav-a ">Home</a><a href="about.html" class="nav-a ">About</a><a href="services.html" class="nav-a is-active">Services</a><a href="dentists.html" class="nav-a ">Dentists</a><a href="contact.html" class="nav-a ">Contact</a></nav>
+    <div class="flex items-center gap-2">
+      <a href="contact.html#book" data-magnet class="btn-blue hidden !py-3 sm:inline-flex">Schedule a Visit <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Open menu" class="grid size-11 place-items-center rounded-full bg-white text-ink shadow ring-1 ring-line lg:hidden"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </div>
+  <div id="menu" class="absolute inset-x-3 top-full rounded-3xl bg-white p-4 shadow-2xl ring-1 ring-line lg:hidden" role="dialog" aria-label="Menu">
+    <nav aria-label="Mobile"><a href="index.html" class="flex items-center justify-between rounded-xl px-3 py-3.5 text-lg font-semibold hover:bg-sky">Home<svg class="size-5 text-eagle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="about.html" class="flex items-center justify-between rounded-xl px-3 py-3.5 text-lg font-semibold hover:bg-sky">About<svg class="size-5 text-eagle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="services.html" class="flex items-center justify-between rounded-xl px-3 py-3.5 text-lg font-semibold hover:bg-sky">Services<svg class="size-5 text-eagle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="dentists.html" class="flex items-center justify-between rounded-xl px-3 py-3.5 text-lg font-semibold hover:bg-sky">Dentists<svg class="size-5 text-eagle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="contact.html" class="flex items-center justify-between rounded-xl px-3 py-3.5 text-lg font-semibold hover:bg-sky">Contact<svg class="size-5 text-eagle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
+    <div class="mt-3 grid gap-2 border-t border-line pt-4"><a href="contact.html#book" class="btn-blue">Schedule a Visit</a><a href="tel:+19072358574" class="btn-line"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> (907) 235-8574</a></div>
+  </div>
+</header>
+<main id="main">
+<section>
+  <div class="relative overflow-hidden bg-ink text-white">
+    <img src="https://images.pexels.com/photos/3845806/pexels-photo-3845806.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" loading="lazy" decoding="async" loading="eager" fetchpriority="high" class="absolute inset-0 size-full object-cover opacity-50">
+    <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-ink/30"></div>
+    <div class="relative mx-auto max-w-[1320px] px-5 pb-16 pt-36 sm:px-8 lg:pb-24 lg:pt-44">
+      <span data-reveal class="tag-dark">Services</span>
+      <h1 data-words class="mt-6 max-w-4xl text-5xl sm:text-7xl">Complete care for every smile.</h1>
+      <p data-reveal data-d="2" class="mt-6 max-w-xl text-lg text-white/75">From six-month cleanings to laser dentistry, sedation, crowns and emergency treatment.</p>
+    </div>
+  </div>
+</section>
+<section class="bg-mist py-20 lg:py-24"><div class="mx-auto max-w-[1320px] px-5 sm:px-8"><div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"><article id="preventive" data-reveal data-d="0" class="scard scroll-mt-28">
+  <span class="scard-ic grid size-14 place-items-center rounded-2xl bg-sky text-eagle"><svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.5 7 10 4-1.5 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+  <h3 class="mt-6 text-2xl">Cleanings &amp; Exams</h3><p class="mt-2 flex-1 text-sm leading-relaxed text-ink/60">Regular cleanings and exams every six months — tartar can't be removed with a toothbrush alone.</p>
+  <div class="mt-6 flex items-center justify-between border-t border-line pt-5"><a href="contact.html?service=preventive#book" class="inline-flex items-center gap-1.5 text-sm font-semibold text-eagle">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://www.eagledentalhomer.com/blog/456740-why-regular-trips-to-your-dentist-are-important" target="_blank" rel="noopener" class="text-xs font-semibold text-ink/45 hover:text-ink">Learn more ↗</a></div></article><article id="deep-cleaning" data-reveal data-d="1" class="scard scroll-mt-28">
+  <span class="scard-ic grid size-14 place-items-center rounded-2xl bg-sky text-eagle"><svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg></span>
+  <h3 class="mt-6 text-2xl">Deep Cleanings</h3><p class="mt-2 flex-1 text-sm leading-relaxed text-ink/60">Scaling and root planing to fight gingivitis and protect your gums.</p>
+  <div class="mt-6 flex items-center justify-between border-t border-line pt-5"><a href="contact.html?service=deep-cleaning#book" class="inline-flex items-center gap-1.5 text-sm font-semibold text-eagle">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://www.eagledentalhomer.com/blog/category/15123-dental-procedures/page/1" target="_blank" rel="noopener" class="text-xs font-semibold text-ink/45 hover:text-ink">Learn more ↗</a></div></article><article id="laser" data-reveal data-d="2" class="scard scroll-mt-28">
+  <span class="scard-ic grid size-14 place-items-center rounded-2xl bg-sky text-eagle"><svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21 14 10M14 10l2-6 4 4-6 2M17 3l1-1M21 7l1-1M19 5l2-2"/></svg></span>
+  <h3 class="mt-6 text-2xl">Laser Dentistry</h3><p class="mt-2 flex-1 text-sm leading-relaxed text-ink/60">Precise, conservative treatment that removes less tissue and tooth structure.</p>
+  <div class="mt-6 flex items-center justify-between border-t border-line pt-5"><a href="contact.html?service=laser#book" class="inline-flex items-center gap-1.5 text-sm font-semibold text-eagle">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://www.eagledentalhomer.com/blog/400240-the-benefits-of-laser-dentistryhomer-laser-dentistry" target="_blank" rel="noopener" class="text-xs font-semibold text-ink/45 hover:text-ink">Learn more ↗</a></div></article><article id="sedation" data-reveal data-d="0" class="scard scroll-mt-28">
+  <span class="scard-ic grid size-14 place-items-center rounded-2xl bg-sky text-eagle"><svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></span>
+  <h3 class="mt-6 text-2xl">Sedation Dentistry</h3><p class="mt-2 flex-1 text-sm leading-relaxed text-ink/60">Relax, feel calm — or even sleep — through your treatment.</p>
+  <div class="mt-6 flex items-center justify-between border-t border-line pt-5"><a href="contact.html?service=sedation#book" class="inline-flex items-center gap-1.5 text-sm font-semibold text-eagle">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://www.eagledentalhomer.com/blog/400143-going-to-the-dentists-doesnt-have-to-be-a-stressful-experience" target="_blank" rel="noopener" class="text-xs font-semibold text-ink/45 hover:text-ink">Learn more ↗</a></div></article><article id="fillings" data-reveal data-d="1" class="scard scroll-mt-28">
+  <span class="scard-ic grid size-14 place-items-center rounded-2xl bg-sky text-eagle"><svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7 .6 3 1 6.5 2.8 6.5 1.6 0 1.7-4.5 4.2-4.5s2.6 4.5 4.2 4.5c1.8 0 2.2-3.5 2.8-6.5.5-2.5 2-4 2-7C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3Z"/></svg></span>
+  <h3 class="mt-6 text-2xl">Tooth-Colored Fillings</h3><p class="mt-2 flex-1 text-sm leading-relaxed text-ink/60">Natural-looking fillings that blend in with your smile.</p>
+  <div class="mt-6 flex items-center justify-between border-t border-line pt-5"><a href="contact.html?service=fillings#book" class="inline-flex items-center gap-1.5 text-sm font-semibold text-eagle">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://www.eagledentalhomer.com/blog/category/15123-dental-procedures/page/1" target="_blank" rel="noopener" class="text-xs font-semibold text-ink/45 hover:text-ink">Learn more ↗</a></div></article><article id="restorative" data-reveal data-d="2" class="scard scroll-mt-28">
+  <span class="scard-ic grid size-14 place-items-center rounded-2xl bg-sky text-eagle"><svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 4 4 5-7 5 7 4-4-2 11H5L3 8Z"/></svg></span>
+  <h3 class="mt-6 text-2xl">Dental Crowns</h3><p class="mt-2 flex-1 text-sm leading-relaxed text-ink/60">Restore damaged teeth so you can bite and chew comfortably again.</p>
+  <div class="mt-6 flex items-center justify-between border-t border-line pt-5"><a href="contact.html?service=restorative#book" class="inline-flex items-center gap-1.5 text-sm font-semibold text-eagle">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://www.eagledentalhomer.com/blog/category/15123-dental-procedures/page/1" target="_blank" rel="noopener" class="text-xs font-semibold text-ink/45 hover:text-ink">Learn more ↗</a></div></article><article id="emergency" data-reveal data-d="0" class="scard scroll-mt-28">
+  <span class="scard-ic grid size-14 place-items-center rounded-2xl bg-sky text-eagle"><svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z"/></svg></span>
+  <h3 class="mt-6 text-2xl">Emergency Treatment</h3><p class="mt-2 flex-1 text-sm leading-relaxed text-ink/60">Knocked-out tooth, lost filling or sudden pain? Call us right away.</p>
+  <div class="mt-6 flex items-center justify-between border-t border-line pt-5"><a href="contact.html?service=emergency#book" class="inline-flex items-center gap-1.5 text-sm font-semibold text-eagle">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://www.eagledentalhomer.com/blog/category/15123-dental-procedures/page/1" target="_blank" rel="noopener" class="text-xs font-semibold text-ink/45 hover:text-ink">Learn more ↗</a></div></article><article id="orthodontics" data-reveal data-d="1" class="scard scroll-mt-28">
+  <span class="scard-ic grid size-14 place-items-center rounded-2xl bg-sky text-eagle"><svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10c3-2 15-2 18 0v4c-3 2-15 2-18 0v-4ZM8 9v6M12 9v6M16 9v6"/></svg></span>
+  <h3 class="mt-6 text-2xl">Orthodontics</h3><p class="mt-2 flex-1 text-sm leading-relaxed text-ink/60">Straighten crowded or crooked teeth for a healthier smile.</p>
+  <div class="mt-6 flex items-center justify-between border-t border-line pt-5"><a href="contact.html?service=orthodontics#book" class="inline-flex items-center gap-1.5 text-sm font-semibold text-eagle">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://www.eagledentalhomer.com/blog/400182-keep-your-smile-healthy" target="_blank" rel="noopener" class="text-xs font-semibold text-ink/45 hover:text-ink">Learn more ↗</a></div></article><article id="cosmetic" data-reveal data-d="2" class="scard scroll-mt-28">
+  <span class="scard-ic grid size-14 place-items-center rounded-2xl bg-sky text-eagle"><svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
+  <h3 class="mt-6 text-2xl">Cosmetic Dentistry</h3><p class="mt-2 flex-1 text-sm leading-relaxed text-ink/60">Brighten and refine your smile with cosmetic and restorative options.</p>
+  <div class="mt-6 flex items-center justify-between border-t border-line pt-5"><a href="contact.html?service=cosmetic#book" class="inline-flex items-center gap-1.5 text-sm font-semibold text-eagle">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://www.eagledentalhomer.com/blog/456740-why-regular-trips-to-your-dentist-are-important" target="_blank" rel="noopener" class="text-xs font-semibold text-ink/45 hover:text-ink">Learn more ↗</a></div></article></div></div></section>
+<section class="mx-auto max-w-[1320px] px-5 py-24 sm:px-8"><div data-reveal class="grid items-center gap-10 rounded-[2.5rem] bg-ink p-8 text-white sm:p-14 lg:grid-cols-[1fr_auto]">
+  <div><span class="tag-dark"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21 14 10M14 10l2-6 4 4-6 2M17 3l1-1M21 7l1-1M19 5l2-2"/></svg> Laser dentistry</span><h2 class="mt-5 text-4xl sm:text-5xl">Precise. Conservative. <span class="text-gold">Comfortable.</span></h2><p class="mt-4 max-w-xl text-white/70">Lasers remove diseased tissue precisely, so less healthy tissue and tooth structure is removed — for a healthier, more beautiful smile.</p></div>
+  <a href="https://www.eagledentalhomer.com/blog/400240-the-benefits-of-laser-dentistryhomer-laser-dentistry" target="_blank" rel="noopener" class="btn-white">Read more <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></section></main><section class="mx-auto max-w-[1320px] px-5 pb-24 sm:px-8">
+  <div class="relative grid overflow-hidden rounded-[2.5rem] bg-ink text-white lg:grid-cols-[1.1fr_.9fr]">
+    <div class="relative z-10 p-8 sm:p-14">
+      <span data-reveal class="tag-dark"><svg class="size-3.5 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg> Your Homer dentist</span>
+      <h2 data-reveal data-d="1" class="mt-6 text-4xl sm:text-6xl">Schedule your visit with us <span class="text-gold">today!</span></h2>
+      <ul data-reveal data-d="2" class="mt-8 grid gap-3 sm:grid-cols-2"><li class="flex items-center gap-3 text-sm text-white/80"><span class="grid size-6 place-items-center rounded-full bg-eagle"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span>Gentle, compassionate care</li><li class="flex items-center gap-3 text-sm text-white/80"><span class="grid size-6 place-items-center rounded-full bg-eagle"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span>Laser &amp; sedation dentistry</li><li class="flex items-center gap-3 text-sm text-white/80"><span class="grid size-6 place-items-center rounded-full bg-eagle"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span>Over 20 years in Homer</li><li class="flex items-center gap-3 text-sm text-white/80"><span class="grid size-6 place-items-center rounded-full bg-eagle"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span>Wheelchair accessible</li><li class="flex items-center gap-3 text-sm text-white/80"><span class="grid size-6 place-items-center rounded-full bg-eagle"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span>Emergency help by phone</li></ul>
+      <div data-reveal data-d="3" class="mt-10 flex flex-wrap items-center gap-4"><a href="contact.html#book" data-magnet class="btn-white">Schedule an Appointment <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:+19072358574" class="group flex items-center gap-3"><span class="grid size-12 place-items-center rounded-full bg-eagle animate-ping-soft"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span class="leading-tight"><span class="block text-xs text-white/55">Call us</span><span class="block font-semibold">(907) 235-8574</span></span></a></div>
+    </div>
+    <div class="relative min-h-[320px]"><div data-parallax=".06" class="absolute -inset-y-16 inset-x-0"><img src="https://images.pexels.com/photos/4270361/pexels-photo-4270361.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Dentist consulting with a patient" loading="lazy" decoding="async"  class="size-full object-cover"></div><div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/30 to-transparent lg:from-ink"></div></div>
+  </div>
+</section>
+<footer class="border-t border-line bg-mist">
+  <div class="mx-auto max-w-[1320px] px-5 pb-28 pt-16 sm:px-8 md:pb-10">
+    <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
+      <div><img src="assets/logo.svg" alt="Eagle Dental" width="240" height="56" class="h-12 w-auto"><p class="mt-5 max-w-xs text-sm leading-relaxed text-ink/60">Gentle, compassionate dental care for Homer, Alaska — established in 2001.</p>
+        <div class="mt-5 flex gap-2"><a href="https://www.yelp.com/biz/james-bourne-dds-eagle-dental-homer" target="_blank" rel="noopener" class="rounded-full border border-line bg-white px-4 py-2 text-xs font-semibold transition hover:border-ink">Yelp</a><a href="https://www.eagledentalhomer.com/blog/category/15123-dental-procedures/page/1" target="_blank" rel="noopener" class="rounded-full border border-line bg-white px-4 py-2 text-xs font-semibold transition hover:border-ink">Our blog</a></div></div>
+      <div><p class="text-sm font-semibold">Company</p><ul class="mt-4 space-y-2.5 text-sm text-ink/60"><li><a href="about.html"  class="hover:text-eagle">About</a></li><li><a href="dentists.html"  class="hover:text-eagle">Dentists</a></li><li><a href="contact.html"  class="hover:text-eagle">Contact</a></li><li><a href="https://www.eagledentalhomer.com/blog/category/15123-dental-procedures/page/1" target=_blank rel=noopener class="hover:text-eagle">Blog</a></li></ul></div><div><p class="text-sm font-semibold">Services</p><ul class="mt-4 space-y-2.5 text-sm text-ink/60"><li><a href="services.html#preventive"  class="hover:text-eagle">Cleanings &amp; Exams</a></li><li><a href="services.html#deep-cleaning"  class="hover:text-eagle">Deep Cleanings</a></li><li><a href="services.html#laser"  class="hover:text-eagle">Laser Dentistry</a></li><li><a href="services.html#sedation"  class="hover:text-eagle">Sedation Dentistry</a></li><li><a href="services.html#fillings"  class="hover:text-eagle">Tooth-Colored Fillings</a></li></ul></div><div><p class="text-sm font-semibold">Visit</p><ul class="mt-4 space-y-2.5 text-sm text-ink/60"><li><a href="https://www.google.com/maps/search/?api=1&query=Eagle+Dental+3732+Ben+Walters+Ln+Homer+AK+99603"  class="hover:text-eagle">3732 Ben Walters Ln</a></li><li><a href="https://www.google.com/maps/search/?api=1&query=Eagle+Dental+3732+Ben+Walters+Ln+Homer+AK+99603"  class="hover:text-eagle">Homer, AK 99603</a></li><li><a href="tel:+19072358574"  class="hover:text-eagle">(907) 235-8574</a></li><li><a href="contact.html"  class="hover:text-eagle">Mon – Fri · 9 – 5</a></li></ul></div>
+    </div>
+    <div class="mt-12 flex flex-col justify-between gap-2 border-t border-line pt-6 text-xs text-ink/45 sm:flex-row"><p>© <span data-year>2026</span> Eagle Dental · Dr. James Bourne, DDS. All rights reserved.</p><p>Homer, Alaska</p></div>
+  </div>
+</footer>
+<nav class="fixed inset-x-3 bottom-3 z-40 grid grid-cols-2 gap-2 rounded-full bg-ink/95 p-1.5 text-white shadow-2xl backdrop-blur md:hidden" aria-label="Quick actions">
+  <a href="tel:+19072358574" class="flex items-center justify-center gap-2 rounded-full py-3 text-sm font-semibold"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> Call</a>
+  <a href="contact.html#book" class="rounded-full bg-eagle py-3 text-center text-sm font-semibold">Book a visit</a>
+</nav>
+</body>
+</html>
